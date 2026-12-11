@@ -3,6 +3,8 @@ import os
 
 from PyInstaller.utils.hooks import collect_data_files
 
+from proxy import __version__
+
 block_cipher = None
 
 import customtkinter
@@ -96,8 +98,8 @@ app = BUNDLE(
     info_plist={
         'CFBundleName': 'TG WS Proxy',
         'CFBundleDisplayName': 'TG WS Proxy',
-        'CFBundleShortVersionString': '1.0.0',
-        'CFBundleVersion': '1.0.0',
+        'CFBundleShortVersionString': __version__,
+        'CFBundleVersion': __version__,
         'LSMinimumSystemVersion': '10.15',
         'LSUIElement': True,
         'NSHighResolutionCapable': True,
